@@ -1,1 +1,1 @@
-![Spice Tools Banner](banner.png)
+![Spice Tools Banner](../banner.png)
